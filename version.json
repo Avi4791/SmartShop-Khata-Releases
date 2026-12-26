@@ -1,0 +1,11 @@
+{
+  "versionCode": 123,
+  "versionName": "1.1.23",
+  "apkFileName": "SmartShopKhata-v1.1.23.apk",
+  "apkName": "SmartShopKhata-v1.1.23.apk",
+  "downloadUrl": "https://avi4791.github.io/SmartShop-Khata-Releases/SmartShopKhata-v1.1.23.apk",
+  "releaseNotes": "feat(ai): add customer history voice command and lookup support",
+  "notes": "feat(ai): add customer history voice command and lookup support",
+  "sha256": "70bd3bc32538424b4999356e6625ee44dc05fa95a622d7e1e266c4a55d4af8d1",
+  "releasedAt": "2026-12-26T13:45:34Z"
+}
