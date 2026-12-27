@@ -1,0 +1,11 @@
+{
+  "versionCode": 125,
+  "versionName": "1.1.25",
+  "apkFileName": "SmartShopKhata-v1.1.25.apk",
+  "apkName": "SmartShopKhata-v1.1.25.apk",
+  "downloadUrl": "https://avi4791.github.io/SmartShop-Khata-Releases/SmartShopKhata-v1.1.25.apk",
+  "releaseNotes": "feat(ui): add custom TopNotificationBanner component",
+  "notes": "feat(ui): add custom TopNotificationBanner component",
+  "sha256": "982b6197c82b58678f0475bb617f6acc44291d39ef5ee4dbf55b5449dbe0f130",
+  "releasedAt": "2026-12-27T03:04:44Z"
+}
